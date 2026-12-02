@@ -1,0 +1,5 @@
+/* 全局样式；组件专属样式在各自 DEFAULT_CSS 中维护 */
+
+#input {
+    height: 3;
+}
